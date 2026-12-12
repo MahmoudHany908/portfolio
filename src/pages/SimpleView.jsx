@@ -603,7 +603,7 @@ export default function SimpleView() {
                     <GamepadIcon /> ITCH.IO
                   </a>
                 </div>
-                <a href="/Mahmoud_Hany_CV.pdf" download className="pixel-btn bg-retro-yellow text-retro-dark hover:bg-white transition-colors px-5 py-4 md:py-5 text-sm sm:text-base md:text-lg shadow-md drop-shadow-[5px_5px_0_rgba(244,180,27,0.3)] w-full flex justify-center items-center gap-3 font-bold tracking-widest">
+                <a href="/MahmoudMazroa_CV.pdf" download="MahmoudMazroa_CV.pdf" className="pixel-btn bg-retro-yellow text-retro-dark hover:bg-white transition-colors px-5 py-4 md:py-5 text-sm sm:text-base md:text-lg shadow-md drop-shadow-[5px_5px_0_rgba(244,180,27,0.3)] w-full flex justify-center items-center gap-3 font-bold tracking-widest">
                   <DownloadIcon /> DOWNLOAD CV
                 </a>
               </div>

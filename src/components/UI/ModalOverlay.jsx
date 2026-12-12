@@ -21,17 +21,17 @@ import VideoGallery from './VideoGallery';
 import portfolioData from '../../data/portfolioData.json';
 
 const GithubIcon = () => (
-  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" /><path d="M9 18c-4.51 2-5-2-7-2" /></svg>
 );
 
 const UnityIcon = () => (
   <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-    <path d="M12.923 11.23l6.54-3.832v7.665l-6.54-3.833zM11.077 11.23l-6.54-3.832v7.665l6.54-3.833zM12 12.827l-6.54 3.832 6.54 3.833 6.54-3.833-6.54-3.832zM12 1.5l-6.54 3.833 6.54 3.832 6.54-3.832L12 1.5z"/>
+    <path d="M12.923 11.23l6.54-3.832v7.665l-6.54-3.833zM11.077 11.23l-6.54-3.832v7.665l6.54-3.833zM12 12.827l-6.54 3.832 6.54 3.833 6.54-3.833-6.54-3.832zM12 1.5l-6.54 3.833 6.54 3.832 6.54-3.832L12 1.5z" />
   </svg>
 );
 
 const VimeoIcon = () => (
-  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23.977 6.416c-.105 2.338-1.739 5.543-4.894 9.609-3.268 4.247-6.026 6.37-8.29 6.37-1.409 0-2.578-1.294-3.553-3.881L5.322 11.4C4.603 8.816 3.834 7.522 3.01 7.522c-.179 0-.806.378-1.881 1.132L0 7.197c1.185-1.044 2.351-2.084 3.501-3.128C5.123 2.601 6.34 1.83 7.147 1.745c1.932-.178 3.123 1.134 3.555 3.937.523 3.393.888 5.508 1.094 6.353.626 2.87 1.304 4.307 2.032 4.307.558 0 1.238-.891 2.037-2.67.799-1.78 1.235-3.134 1.305-4.07.139-1.564-.452-2.345-1.777-2.345-.626 0-1.27.145-1.933.433 1.288-4.225 3.755-6.275 7.4-6.149 2.709.096 3.987 1.815 3.835 5.155z"/></svg>
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23.977 6.416c-.105 2.338-1.739 5.543-4.894 9.609-3.268 4.247-6.026 6.37-8.29 6.37-1.409 0-2.578-1.294-3.553-3.881L5.322 11.4C4.603 8.816 3.834 7.522 3.01 7.522c-.179 0-.806.378-1.881 1.132L0 7.197c1.185-1.044 2.351-2.084 3.501-3.128C5.123 2.601 6.34 1.83 7.147 1.745c1.932-.178 3.123 1.134 3.555 3.937.523 3.393.888 5.508 1.094 6.353.626 2.87 1.304 4.307 2.032 4.307.558 0 1.238-.891 2.037-2.67.799-1.78 1.235-3.134 1.305-4.07.139-1.564-.452-2.345-1.777-2.345-.626 0-1.27.145-1.933.433 1.288-4.225 3.755-6.275 7.4-6.149 2.709.096 3.987 1.815 3.835 5.155z" /></svg>
 );
 
 const getSkillIcon = (skillName) => {
@@ -59,11 +59,10 @@ const getCategoryIcon = (category) => {
 const ExperienceCard = ({ exp, expanded = true, onToggle }) => (
   <div
     onClick={onToggle}
-    className={`bg-[#141829] border-2 transition-all cursor-pointer select-none overflow-hidden ${
-      expanded
-        ? 'border-retro-light-green shadow-[0_0_18px_rgba(131,235,114,0.16),5px_5px_0_rgba(0,0,0,0.6)]'
-        : 'border-retro-gray hover:border-retro-light-green shadow-[5px_5px_0_rgba(0,0,0,0.5)]'
-    }`}
+    className={`bg-[#141829] border-2 transition-all cursor-pointer select-none overflow-hidden ${expanded
+      ? 'border-retro-light-green shadow-[0_0_18px_rgba(131,235,114,0.16),5px_5px_0_rgba(0,0,0,0.6)]'
+      : 'border-retro-gray hover:border-retro-light-green shadow-[5px_5px_0_rgba(0,0,0,0.5)]'
+      }`}
   >
     <div className="p-5 flex flex-col gap-3">
       <div className="flex items-start justify-between gap-3">
@@ -90,17 +89,17 @@ const ExperienceCard = ({ exp, expanded = true, onToggle }) => (
             style={
               expanded
                 ? {
-                    backgroundColor: '#f4b41b',
-                    borderColor: '#ffffff',
-                    color: '#0f172a',
-                    boxShadow: '0 0 14px rgba(244,180,27,0.6), 3px 3px 0 #000'
-                  }
+                  backgroundColor: '#f4b41b',
+                  borderColor: '#ffffff',
+                  color: '#0f172a',
+                  boxShadow: '0 0 14px rgba(244,180,27,0.6), 3px 3px 0 #000'
+                }
                 : {
-                    backgroundColor: '#182438',
-                    borderColor: '#83eb72',
-                    color: '#83eb72',
-                    boxShadow: '0 0 14px rgba(131,235,114,0.55), 3px 3px 0 #000'
-                  }
+                  backgroundColor: '#182438',
+                  borderColor: '#83eb72',
+                  color: '#83eb72',
+                  boxShadow: '0 0 14px rgba(131,235,114,0.55), 3px 3px 0 #000'
+                }
             }
           >
             <ChevronDown
@@ -164,14 +163,14 @@ export default function ModalOverlay({ node, onClose }) {
       {node && (
         <>
           {/* Backdrop */}
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             className="absolute inset-0 bg-black/60 z-40 pointer-events-auto"
             onClick={onClose}
           />
-          
+
           {/* Panel */}
           <motion.div
             initial={{ x: '100%' }}
@@ -180,18 +179,18 @@ export default function ModalOverlay({ node, onClose }) {
             transition={{ type: 'spring', damping: 25, stiffness: 200 }}
             className="absolute top-0 right-0 w-full md:w-[600px] h-full bg-retro-dark border-l-0 md:border-l-8 border-retro-gray p-4 md:p-8 z-50 overflow-y-auto pointer-events-auto shadow-2xl"
           >
-            <button 
-              onClick={onClose} 
+            <button
+              onClick={onClose}
               className="absolute top-4 right-4 md:top-6 md:right-6 text-retro-text hover:text-retro-red transition-colors z-10"
             >
               <X size={24} className="md:w-7 md:h-7" />
             </button>
-            
+
             <div className="pixel-box mb-6 md:mb-8 mt-2 md:mt-4 flex items-center gap-4 md:gap-6">
               {node.type === 'about' && (
-                <img 
-                  src="/profile.jpg" 
-                  alt="Mahmoud Hany Mazroa" 
+                <img
+                  src="/profile.jpg"
+                  alt="Mahmoud Hany Mazroa"
                   className="w-20 h-20 md:w-28 md:h-28 object-cover object-[50%_10%] scale-[1.05] pixel-border border-2 border-retro-dark shrink-0"
                 />
               )}
@@ -230,8 +229,8 @@ export default function ModalOverlay({ node, onClose }) {
                   {/* Download CV Action — Cleanly Spaced Below Bio & Above Cards */}
                   <div className="mt-8 mb-10 pb-8 border-b-2 border-dashed border-retro-gray/60">
                     <a
-                      href="/Mahmoud_Hany_CV.pdf"
-                      download
+                      href="/MahmoudMazroa_CV.pdf"
+                      download="MahmoudMazroa_CV.pdf"
                       className="pixel-btn bg-retro-yellow text-retro-dark hover:bg-white transition-colors px-5 py-4 text-xs md:text-sm shadow-[5px_5px_0_rgba(0,0,0,0.65)] w-full flex justify-center items-center gap-2.5 font-bold tracking-widest"
                     >
                       <Download size={18} /> DOWNLOAD CV
@@ -298,32 +297,32 @@ export default function ModalOverlay({ node, onClose }) {
                       >
                         {aboutTab === 'experience'
                           ? experiences.map((exp) => (
-                              <ExperienceCard
-                                key={exp.id}
-                                exp={exp}
-                                expanded={openExpId === exp.id}
-                                onToggle={() =>
-                                  setOpenExpId((curr) => (curr === exp.id ? null : exp.id))
-                                }
-                              />
-                            ))
+                            <ExperienceCard
+                              key={exp.id}
+                              exp={exp}
+                              expanded={openExpId === exp.id}
+                              onToggle={() =>
+                                setOpenExpId((curr) => (curr === exp.id ? null : exp.id))
+                              }
+                            />
+                          ))
                           : educations.map((edu) => <EducationCard key={edu.id} edu={edu} />)}
                       </motion.div>
                     </AnimatePresence>
                   </div>
                 </div>
               )}
-              
+
               {node.type === 'skills' && (
                 <div className="space-y-6 pl-4 border-l-4 border-retro-gray relative mt-8">
                   {Object.entries(portfolioData.profile.skills).map(([category, skills]) => (
                     <div key={category} className="relative">
                       {/* Tree Branch line */}
                       <div className="absolute -left-4 top-4 w-4 h-1 bg-retro-gray" />
-                      
+
                       <div className="bg-retro-dark border-2 border-retro-gray p-4 shadow-xl">
                         <h3 className="font-pixel text-[12px] text-retro-yellow mb-4 flex items-center gap-3">
-                           {getCategoryIcon(category)} {category}
+                          {getCategoryIcon(category)} {category}
                         </h3>
                         <div className="flex flex-wrap gap-3">
                           {skills.map(skill => (
@@ -357,7 +356,7 @@ export default function ModalOverlay({ node, onClose }) {
               {node.summary && node.type !== 'about' && node.type !== 'contact' && node.type !== 'skills' && (
                 <div className="space-y-6">
                   <VideoGallery singleVideo={node.video} videos={node.videos} image={node.image} />
-                  
+
                   {(node.gradInfo || node.client || node.jam) && (
                     <div className="w-full flex flex-col gap-4">
                       {node.gradInfo && (
@@ -426,7 +425,7 @@ export default function ModalOverlay({ node, onClose }) {
                   )}
                 </div>
               )}
-              
+
               {node.tech && (
                 <div>
                   <h4 className="font-pixel text-[10px] text-retro-green mb-4 mt-8">TECH STACK</h4>

@@ -114,7 +114,7 @@ export default function QuickView() {
                   <GithubIcon />
                   <span className="font-display tracking-widest uppercase text-xs">GitHub</span>
                 </a>
-                <a href="/Mahmoud_Hany_CV.pdf" download className="flex flex-col gap-4 text-amber-500 hover:text-white transition-colors group">
+                <a href="/MahmoudMazroa_CV.pdf" download="MahmoudMazroa_CV.pdf" className="flex flex-col gap-4 text-amber-500 hover:text-white transition-colors group">
                   <Download size={20} />
                   <span className="font-display tracking-widest uppercase text-xs">CV Resume</span>
                 </a>
