@@ -7,14 +7,14 @@ import { HubIconSims, HubIconVR, HubIconJams, GAME_SPRITES } from '../components
 import portfolioData from '../data/portfolioData.json';
 
 const GithubIcon = () => (
-  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" /><path d="M9 18c-4.51 2-5-2-7-2" /></svg>
 );
 const LinkedinIcon = () => (
-  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect width="4" height="12" x="2" y="9" /><circle cx="4" cy="4" r="2" /></svg>
 );
 
 const MailIcon = () => (
-  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>
 );
 const GamepadIcon = () => (
   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="6" y1="12" x2="10" y2="12"></line><line x1="8" y1="10" x2="8" y2="14"></line><line x1="15" y1="13" x2="15.01" y2="13"></line><line x1="18" y1="11" x2="18.01" y2="11"></line><rect x="2" y="6" width="20" height="12" rx="2"></rect></svg>
@@ -25,24 +25,24 @@ const DownloadIcon = () => (
 );
 
 const UserIcon = () => (
-  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" /><circle cx="12" cy="7" r="4" /></svg>
 );
 const WrenchIcon = () => (
-  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" /></svg>
 );
 const FolderIcon = () => (
-  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" /></svg>
 );
 const PhoneIcon = () => (
-  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg>
 );
 
 const TrophyIcon = () => (
-  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" /><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" /><path d="M4 22h16" /><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" /><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" /><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" /></svg>
 );
 
 const VimeoIcon = () => (
-  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23.977 6.416c-.105 2.338-1.739 5.543-4.894 9.609-3.268 4.247-6.026 6.37-8.29 6.37-1.409 0-2.578-1.294-3.553-3.881L5.322 11.4C4.603 8.816 3.834 7.522 3.01 7.522c-.179 0-.806.378-1.881 1.132L0 7.197c1.185-1.044 2.351-2.084 3.501-3.128C5.123 2.601 6.34 1.83 7.147 1.745c1.932-.178 3.123 1.134 3.555 3.937.523 3.393.888 5.508 1.094 6.353.626 2.87 1.304 4.307 2.032 4.307.558 0 1.238-.891 2.037-2.67.799-1.78 1.235-3.134 1.305-4.07.139-1.564-.452-2.345-1.777-2.345-.626 0-1.27.145-1.933.433 1.288-4.225 3.755-6.275 7.4-6.149 2.709.096 3.987 1.815 3.835 5.155z"/></svg>
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23.977 6.416c-.105 2.338-1.739 5.543-4.894 9.609-3.268 4.247-6.026 6.37-8.29 6.37-1.409 0-2.578-1.294-3.553-3.881L5.322 11.4C4.603 8.816 3.834 7.522 3.01 7.522c-.179 0-.806.378-1.881 1.132L0 7.197c1.185-1.044 2.351-2.084 3.501-3.128C5.123 2.601 6.34 1.83 7.147 1.745c1.932-.178 3.123 1.134 3.555 3.937.523 3.393.888 5.508 1.094 6.353.626 2.87 1.304 4.307 2.032 4.307.558 0 1.238-.891 2.037-2.67.799-1.78 1.235-3.134 1.305-4.07.139-1.564-.452-2.345-1.777-2.345-.626 0-1.27.145-1.933.433 1.288-4.225 3.755-6.275 7.4-6.149 2.709.096 3.987 1.815 3.835 5.155z" /></svg>
 );
 
 const RetroParticles = () => {
@@ -231,11 +231,13 @@ const ProjectCard = ({ proj, gradInfo, compact = false }) => {
   // Wide Horizontal Showcase Card (used in Arrow Carousel & Master-Detail Stage)
   return (
     <div className="w-full flex flex-col xl:flex-row pixel-box bg-retro-dark border-[6px] border-retro-purple transition-colors duration-300 hover:border-retro-light-blue group overflow-hidden p-0">
-      <div className="w-full xl:w-[52%] shrink-0 bg-black/45 flex flex-col justify-center border-b-[6px] xl:border-b-0 xl:border-r-[6px] border-retro-purple p-4 md:p-6">
+      <div className="w-full xl:w-[52%] shrink-0 bg-black/45 flex flex-col justify-center border-b-[6px] xl:border-b-0 xl:border-r-[6px] border-retro-purple p-4 md:p-6 [&>*:first-child]:mb-0">
         <VideoGallery singleVideo={proj.video} videos={proj.videos} image={proj.image} />
-        <div className="mt-3 flex justify-center">
-          <ProjectActionLinks proj={proj} />
-        </div>
+        {(proj.githubLink || proj.itchLink || proj.jamLink) && (
+          <div className="mt-4 flex justify-center">
+            <ProjectActionLinks proj={proj} />
+          </div>
+        )}
       </div>
 
       <div className="flex-1 flex flex-col p-6 md:p-8 justify-between gap-5">
@@ -432,7 +434,7 @@ export default function SimpleView() {
   return (
     <div className="min-h-screen bg-retro-dark text-retro-text font-chakra relative">
       <RetroParticles />
-      
+
       {/* Sticky Navigation */}
       <nav className="sticky top-0 z-50 bg-retro-dark/95 backdrop-blur-md border-b-4 border-retro-gray shadow-[0_10px_30px_-10px_rgba(0,0,0,0.8)] py-2.5 md:py-3 px-4 md:px-8">
         {/* ── DESKTOP NAVBAR (md and up — unchanged!) ── */}
@@ -448,11 +450,10 @@ export default function SimpleView() {
                 <a
                   key={id}
                   href={`#${id}`}
-                  className={`font-pixel text-sm whitespace-nowrap flex items-center gap-2 px-3 py-2 relative transition-all duration-300 hover:scale-105 ${
-                    isActive
-                      ? 'text-retro-yellow drop-shadow-[0_0_10px_rgba(244,180,27,0.6)]'
-                      : 'text-retro-light-blue hover:text-white'
-                  }`}
+                  className={`font-pixel text-sm whitespace-nowrap flex items-center gap-2 px-3 py-2 relative transition-all duration-300 hover:scale-105 ${isActive
+                    ? 'text-retro-yellow drop-shadow-[0_0_10px_rgba(244,180,27,0.6)]'
+                    : 'text-retro-light-blue hover:text-white'
+                    }`}
                 >
                   {isActive && <span className="text-retro-yellow text-sm animate-pulse">▸</span>}
                   <Icon /> {label}
@@ -491,11 +492,10 @@ export default function SimpleView() {
             type="button"
             onClick={() => setMobileMenuOpen((v) => !v)}
             aria-label="Toggle navigation menu"
-            className={`w-11 h-10 border-[3px] flex items-center justify-center transition-colors shadow-[4px_4px_0_#000] cursor-pointer active:translate-y-0.5 ${
-              mobileMenuOpen
-                ? 'bg-retro-yellow text-black border-white'
-                : 'bg-[#182036] text-white border-white'
-            }`}
+            className={`w-11 h-10 border-[3px] flex items-center justify-center transition-colors shadow-[4px_4px_0_#000] cursor-pointer active:translate-y-0.5 ${mobileMenuOpen
+              ? 'bg-retro-yellow text-black border-white'
+              : 'bg-[#182036] text-white border-white'
+              }`}
           >
             {mobileMenuOpen ? <X size={22} strokeWidth={3} /> : <Menu size={22} strokeWidth={3} />}
           </button>
@@ -526,11 +526,10 @@ export default function SimpleView() {
                       key={id}
                       type="button"
                       onClick={() => handleMobileNavJump(id)}
-                      className={`w-full px-4 py-3.5 border-2 font-pixel text-xs flex items-center justify-between transition-colors cursor-pointer ${
-                        isActive
-                          ? 'bg-[#231d0c] border-retro-yellow text-retro-yellow shadow-[4px_4px_0_#000]'
-                          : 'bg-[#181f36] border-slate-600 text-white hover:border-white shadow-[4px_4px_0_#000]'
-                      }`}
+                      className={`w-full px-4 py-3.5 border-2 font-pixel text-xs flex items-center justify-between transition-colors cursor-pointer ${isActive
+                        ? 'bg-[#231d0c] border-retro-yellow text-retro-yellow shadow-[4px_4px_0_#000]'
+                        : 'bg-[#181f36] border-slate-600 text-white hover:border-white shadow-[4px_4px_0_#000]'
+                        }`}
                     >
                       <span className="flex items-center gap-3">
                         <Icon />
@@ -557,17 +556,17 @@ export default function SimpleView() {
       </nav>
 
       <div className="w-full pb-32 relative z-10 overflow-x-hidden">
-        
-        <motion.header 
+
+        <motion.header
           initial="hidden" animate="visible" variants={fadeUpVariant}
           className="max-w-5xl mx-auto px-4 md:px-8 lg:px-12 pt-12 md:pt-16 flex flex-col md:flex-row justify-between items-center md:items-start gap-8 border-b-6 border-retro-gray pb-12"
         >
           <div className="flex flex-col md:flex-row items-center md:items-start gap-6 md:gap-8 group w-full">
             <div className="relative shrink-0 mx-auto md:mx-0">
               <div className="absolute inset-0 bg-retro-yellow transform translate-x-3 translate-y-3 group-hover:translate-x-5 group-hover:translate-y-5 transition-transform duration-300"></div>
-              <img 
-                src="/profile.jpg" 
-                alt="Mahmoud Hany" 
+              <img
+                src="/profile.jpg"
+                alt="Mahmoud Hany"
                 className="relative w-32 h-32 md:w-40 md:h-40 object-cover object-[50%_10%] scale-[1.05] pixel-border border-6 border-retro-dark shadow-xl z-10 md:filter md:grayscale md:group-hover:grayscale-0 transition-all duration-500"
               />
             </div>
@@ -580,7 +579,7 @@ export default function SimpleView() {
                   {profile.role}
                 </h2>
               </div>
-              
+
               {/* Retro Action & Contact Buttons — cleanly aligned & full-width on mobile! */}
               <div className="w-full mt-auto pt-4 space-y-4 md:space-y-5">
                 <Link
@@ -667,118 +666,116 @@ export default function SimpleView() {
               >
                 {mobileAboutTab === 'experience'
                   ? internships.map((exp) => {
-                      const expanded = openMobileExpId === exp.id;
-                      return (
-                        <div
-                          key={exp.id}
-                          onClick={() =>
-                            setOpenMobileExpId((curr) => (curr === exp.id ? null : exp.id))
-                          }
-                          className={`bg-[#141829] border-2 transition-all cursor-pointer select-none overflow-hidden ${
-                            expanded
-                              ? 'border-retro-light-green shadow-[0_0_18px_rgba(131,235,114,0.16),5px_5px_0_rgba(0,0,0,0.6)]'
-                              : 'border-retro-gray hover:border-retro-light-green shadow-[5px_5px_0_rgba(0,0,0,0.5)]'
+                    const expanded = openMobileExpId === exp.id;
+                    return (
+                      <div
+                        key={exp.id}
+                        onClick={() =>
+                          setOpenMobileExpId((curr) => (curr === exp.id ? null : exp.id))
+                        }
+                        className={`bg-[#141829] border-2 transition-all cursor-pointer select-none overflow-hidden ${expanded
+                          ? 'border-retro-light-green shadow-[0_0_18px_rgba(131,235,114,0.16),5px_5px_0_rgba(0,0,0,0.6)]'
+                          : 'border-retro-gray hover:border-retro-light-green shadow-[5px_5px_0_rgba(0,0,0,0.5)]'
                           }`}
-                        >
-                          <div className="p-5 flex flex-col gap-3">
-                            <div className="flex items-start justify-between gap-3">
-                              <div className="min-w-0 flex-1">
-                                <div className="font-pixel text-sm sm:text-base text-white leading-relaxed">
-                                  {exp.title}
-                                </div>
-                                <div className="font-chakra text-base sm:text-lg font-bold text-retro-light-green mt-1">
-                                  {exp.institution}
-                                </div>
-                                <div className="mt-2">
-                                  <span className="inline-block font-pixel text-[10px] sm:text-xs text-slate-300 bg-black/60 border border-retro-gray px-2.5 py-1 whitespace-nowrap">
-                                    {exp.date}
-                                  </span>
-                                </div>
+                      >
+                        <div className="p-5 flex flex-col gap-3">
+                          <div className="flex items-start justify-between gap-3">
+                            <div className="min-w-0 flex-1">
+                              <div className="font-pixel text-sm sm:text-base text-white leading-relaxed">
+                                {exp.title}
                               </div>
-
-                              {/* Glowing Arcade Expand Square [▼] / [▲] */}
-                              <div className="pt-0.5 shrink-0">
-                                <motion.div
-                                  animate={!expanded ? { y: [0, 2.5, 0] } : { y: 0 }}
-                                  transition={{
-                                    duration: 1.2,
-                                    repeat: Infinity,
-                                    ease: 'easeInOut'
-                                  }}
-                                  className="w-9 h-9 border-2 flex items-center justify-center shrink-0 transition-colors"
-                                  style={
-                                    expanded
-                                      ? {
-                                          backgroundColor: '#f4b41b',
-                                          borderColor: '#ffffff',
-                                          color: '#0f172a',
-                                          boxShadow:
-                                            '0 0 14px rgba(244,180,27,0.6), 3px 3px 0 #000'
-                                        }
-                                      : {
-                                          backgroundColor: '#182438',
-                                          borderColor: '#83eb72',
-                                          color: '#83eb72',
-                                          boxShadow:
-                                            '0 0 14px rgba(131,235,114,0.55), 3px 3px 0 #000'
-                                        }
-                                  }
-                                >
-                                  <ChevronDown
-                                    size={22}
-                                    strokeWidth={3.5}
-                                    className={`transition-transform duration-200 ${
-                                      expanded ? 'rotate-180' : ''
-                                    }`}
-                                  />
-                                </motion.div>
+                              <div className="font-chakra text-base sm:text-lg font-bold text-retro-light-green mt-1">
+                                {exp.institution}
+                              </div>
+                              <div className="mt-2">
+                                <span className="inline-block font-pixel text-[10px] sm:text-xs text-slate-300 bg-black/60 border border-retro-gray px-2.5 py-1 whitespace-nowrap">
+                                  {exp.date}
+                                </span>
                               </div>
                             </div>
 
-                            {expanded &&
-                              (exp.bullets ? (
-                                <ul className="space-y-2.5 border-l-2 border-retro-light-green/50 pl-3.5 pt-2 m-0 list-none">
-                                  {exp.bullets.map((b, idx) => (
-                                    <li
-                                      key={idx}
-                                      className="font-chakra text-left text-base text-slate-200 leading-relaxed flex items-start gap-2.5"
-                                    >
-                                      <span className="text-retro-light-green shrink-0 mt-1">
-                                        ▸
-                                      </span>
-                                      <span>{b}</span>
-                                    </li>
-                                  ))}
-                                </ul>
-                              ) : exp.description ? (
-                                <p className="font-chakra text-left text-base text-slate-200 leading-relaxed border-l-2 border-retro-light-green/50 pl-3.5 pt-2 m-0">
-                                  {exp.description}
-                                </p>
-                              ) : null)}
+                            {/* Glowing Arcade Expand Square [▼] / [▲] */}
+                            <div className="pt-0.5 shrink-0">
+                              <motion.div
+                                animate={!expanded ? { y: [0, 2.5, 0] } : { y: 0 }}
+                                transition={{
+                                  duration: 1.2,
+                                  repeat: Infinity,
+                                  ease: 'easeInOut'
+                                }}
+                                className="w-9 h-9 border-2 flex items-center justify-center shrink-0 transition-colors"
+                                style={
+                                  expanded
+                                    ? {
+                                      backgroundColor: '#f4b41b',
+                                      borderColor: '#ffffff',
+                                      color: '#0f172a',
+                                      boxShadow:
+                                        '0 0 14px rgba(244,180,27,0.6), 3px 3px 0 #000'
+                                    }
+                                    : {
+                                      backgroundColor: '#182438',
+                                      borderColor: '#83eb72',
+                                      color: '#83eb72',
+                                      boxShadow:
+                                        '0 0 14px rgba(131,235,114,0.55), 3px 3px 0 #000'
+                                    }
+                                }
+                              >
+                                <ChevronDown
+                                  size={22}
+                                  strokeWidth={3.5}
+                                  className={`transition-transform duration-200 ${expanded ? 'rotate-180' : ''
+                                    }`}
+                                />
+                              </motion.div>
+                            </div>
                           </div>
-                        </div>
-                      );
-                    })
-                  : education.map((edu) => (
-                      <div
-                        key={edu.id}
-                        className="bg-[#141829] border-2 border-retro-gray p-5 shadow-[5px_5px_0_rgba(0,0,0,0.5)] flex flex-col gap-2"
-                      >
-                        <div className="font-pixel text-sm sm:text-base text-white leading-relaxed">
-                          {edu.degree}
-                        </div>
-                        <div className="font-chakra text-base sm:text-lg font-bold text-retro-light-blue">
-                          {edu.institution}
-                        </div>
-                        <div className="font-pixel text-[10px] sm:text-xs text-slate-400 tracking-wider pt-1">
-                          {edu.date}
+
+                          {expanded &&
+                            (exp.bullets ? (
+                              <ul className="space-y-2.5 border-l-2 border-retro-light-green/50 pl-3.5 pt-2 m-0 list-none">
+                                {exp.bullets.map((b, idx) => (
+                                  <li
+                                    key={idx}
+                                    className="font-chakra text-left text-base text-slate-200 leading-relaxed flex items-start gap-2.5"
+                                  >
+                                    <span className="text-retro-light-green shrink-0 mt-1">
+                                      ▸
+                                    </span>
+                                    <span>{b}</span>
+                                  </li>
+                                ))}
+                              </ul>
+                            ) : exp.description ? (
+                              <p className="font-chakra text-left text-base text-slate-200 leading-relaxed border-l-2 border-retro-light-green/50 pl-3.5 pt-2 m-0">
+                                {exp.description}
+                              </p>
+                            ) : null)}
                         </div>
                       </div>
-                    ))}
+                    );
+                  })
+                  : education.map((edu) => (
+                    <div
+                      key={edu.id}
+                      className="bg-[#141829] border-2 border-retro-gray p-5 shadow-[5px_5px_0_rgba(0,0,0,0.5)] flex flex-col gap-2"
+                    >
+                      <div className="font-pixel text-sm sm:text-base text-white leading-relaxed">
+                        {edu.degree}
+                      </div>
+                      <div className="font-chakra text-base sm:text-lg font-bold text-retro-light-blue">
+                        {edu.institution}
+                      </div>
+                      <div className="font-pixel text-[10px] sm:text-xs text-slate-400 tracking-wider pt-1">
+                        {edu.date}
+                      </div>
+                    </div>
+                  ))}
               </motion.div>
             </AnimatePresence>
           </div>
-          
+
           {/* ── DESKTOP (lg and up): SIDE-BY-SIDE EDUCATION & EXPERIENCE STACKS ── */}
           <div className="hidden lg:grid lg:grid-cols-2 gap-16 lg:gap-20">
             {/* Education Stack */}
@@ -786,8 +783,8 @@ export default function SimpleView() {
               <h4 className="font-pixel text-xl md:text-2xl text-retro-yellow mb-8 flex items-center gap-4"><span className="text-3xl">🎓</span> Education</h4>
               <div className="flex flex-col relative pt-4">
                 {education.map((edu, i) => (
-                  <motion.div 
-                    key={edu.id} 
+                  <motion.div
+                    key={edu.id}
                     className={`pixel-box bg-retro-dark border-[6px] border-retro-gray p-4 md:p-8 relative z-${10 - i} ${i > 0 ? '-mt-2 md:-mt-8' : ''} transition-all duration-500 hover:z-20 hover:border-retro-yellow hover:translate-x-4 md:hover:translate-x-8 hover:-translate-y-2 hover:shadow-[16px_16px_0_rgba(244,180,27,0.4)] group`}
                   >
                     <div className="font-pixel text-base md:text-lg text-white mb-3 group-hover:text-retro-yellow transition-colors leading-relaxed">{edu.degree}</div>
@@ -803,8 +800,8 @@ export default function SimpleView() {
               <h4 className="font-pixel text-xl md:text-2xl text-retro-light-green mb-8 flex items-center gap-4"><span className="text-3xl">⚔️</span> Experience</h4>
               <div className="flex flex-col relative pt-4">
                 {internships.map((int, i) => (
-                  <motion.div 
-                    key={int.id} 
+                  <motion.div
+                    key={int.id}
                     style={{ zIndex: 10 - i }}
                     className={`pixel-box bg-retro-dark border-[6px] border-retro-gray p-4 md:p-8 relative ${i > 0 ? '-mt-2 md:-mt-8' : ''} transition-all duration-500 hover:!z-30 hover:border-retro-light-green hover:translate-x-4 md:hover:translate-x-8 hover:-translate-y-2 hover:shadow-[16px_16px_0_rgba(131,235,114,0.4)] group`}
                   >
@@ -838,8 +835,8 @@ export default function SimpleView() {
           <h3 className="font-pixel text-2xl sm:text-3xl md:text-4xl text-retro-green mb-12 text-center pb-4 border-b-4 border-retro-gray border-dashed">Technical Arsenal</h3>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {Object.entries(profile.skills).map(([category, items], idx) => (
-              <motion.div 
-                key={category} 
+              <motion.div
+                key={category}
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 transition={{ delay: idx * 0.1 }}
@@ -957,23 +954,22 @@ export default function SimpleView() {
                           ref={isCurrent ? activeCartridgeRef : null}
                           type="button"
                           onClick={() => setCarouselIdx(i)}
-                          className={`relative shrink-0 h-[74px] max-w-[210px] sm:max-w-none px-3 sm:px-4 border-[3px] flex items-center gap-2.5 sm:gap-3.5 cursor-pointer transition-colors text-left ${
-                            isCurrent ? 'scale-105 z-10' : 'hover:border-retro-light-blue opacity-75 hover:opacity-100'
-                          }`}
+                          className={`relative shrink-0 h-[74px] max-w-[210px] sm:max-w-none px-3 sm:px-4 border-[3px] flex items-center gap-2.5 sm:gap-3.5 cursor-pointer transition-colors text-left ${isCurrent ? 'scale-105 z-10' : 'hover:border-retro-light-blue opacity-75 hover:opacity-100'
+                            }`}
                           style={
                             isCurrent
                               ? {
-                                  background:
-                                    'linear-gradient(180deg, #fef08a 0%, #f4b41b 60%, #eab308 100%)',
-                                  borderColor: '#000000',
-                                  boxShadow:
-                                    '0 0 26px rgba(244,180,27,0.55), 5px 5px 0 #000'
-                                }
+                                background:
+                                  'linear-gradient(180deg, #fef08a 0%, #f4b41b 60%, #eab308 100%)',
+                                borderColor: '#000000',
+                                boxShadow:
+                                  '0 0 26px rgba(244,180,27,0.55), 5px 5px 0 #000'
+                              }
                               : {
-                                  backgroundColor: '#151a2c',
-                                  borderColor: '#475569',
-                                  boxShadow: '5px 5px 0 #000'
-                                }
+                                backgroundColor: '#151a2c',
+                                borderColor: '#475569',
+                                boxShadow: '5px 5px 0 #000'
+                              }
                           }
                         >
                           {/* Large 44x44 Pixel Icon Box */}
@@ -1033,11 +1029,10 @@ export default function SimpleView() {
                       key={it.id}
                       type="button"
                       onClick={() => setCarouselIdx(idx)}
-                      className={`h-3 transition-all cursor-pointer border-2 border-black ${
-                        idx === safeIdx
-                          ? 'w-9 bg-retro-yellow shadow-[0_0_10px_rgba(244,180,27,0.6)]'
-                          : 'w-3 bg-slate-600 hover:bg-slate-400'
-                      }`}
+                      className={`h-3 transition-all cursor-pointer border-2 border-black ${idx === safeIdx
+                        ? 'w-9 bg-retro-yellow shadow-[0_0_10px_rgba(244,180,27,0.6)]'
+                        : 'w-3 bg-slate-600 hover:bg-slate-400'
+                        }`}
                       aria-label={`Jump to ${it.title}`}
                     />
                   ))}
@@ -1065,13 +1060,13 @@ export default function SimpleView() {
           )}
         </div>
 
-        <motion.section id="contact" 
+        <motion.section id="contact"
           initial="hidden" whileInView="visible" viewport={{ margin: "-25% 0px -25% 0px" }} variants={sectionFocusVariant}
           className="max-w-5xl mx-auto px-4 md:px-8 lg:px-12 pt-32 mt-16 scroll-mt-28 flex flex-col items-center relative z-10 w-full"
         >
           <h3 className="font-pixel text-3xl md:text-4xl text-retro-green mb-12 text-center pb-4 border-b-4 border-retro-gray border-dashed w-full max-w-5xl">Contact</h3>
           {/* 1. Quote */}
-          <motion.div 
+          <motion.div
             variants={{
               hidden: { opacity: 0, y: 30 },
               visible: { opacity: 1, y: 0, transition: { duration: 0.8 } }
@@ -1087,7 +1082,7 @@ export default function SimpleView() {
           </motion.div>
 
           {/* 2. Teleport Bubble / Let's Connect */}
-          <motion.div 
+          <motion.div
             variants={{
               hidden: { opacity: 0, scale: 0.5, filter: "blur(10px)" },
               visible: { opacity: 1, scale: 1, filter: "blur(0px)", transition: { type: "spring", bounce: 0.5, duration: 1, staggerChildren: 0.2, delayChildren: 0.4 } }
@@ -1109,8 +1104,8 @@ export default function SimpleView() {
 
             {/* 3. Teleport Pads */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-16 md:gap-12 relative z-10 pt-10">
-              
-              <motion.a 
+
+              <motion.a
                 href={`mailto:${profile.email}`}
                 variants={{ hidden: { opacity: 0, y: 50 }, visible: { opacity: 1, y: 0, transition: { type: "spring" } } }}
                 whileHover={{ scale: 1.1, y: -10 }}
@@ -1129,7 +1124,7 @@ export default function SimpleView() {
                 </div>
               </motion.a>
 
-              <motion.div 
+              <motion.div
                 variants={{ hidden: { opacity: 0, y: 50 }, visible: { opacity: 1, y: 0, transition: { type: "spring" } } }}
                 whileHover={{ scale: 1.1, y: -10 }}
                 className="flex flex-col items-center gap-6 group relative"
@@ -1145,7 +1140,7 @@ export default function SimpleView() {
                 </div>
               </motion.div>
 
-              <motion.div 
+              <motion.div
                 variants={{ hidden: { opacity: 0, y: 50 }, visible: { opacity: 1, y: 0, transition: { type: "spring" } } }}
                 whileHover={{ scale: 1.1, y: -10 }}
                 className="flex flex-col items-center gap-6 group relative"
